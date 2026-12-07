@@ -411,3 +411,11 @@ No automatic latest-main trust, historical evidence rewriting or unapproved scop
 Complete CR-P4-005 governance repin and validation. After successful reconciliation, proceed to P5 design preparation under a separate release gate.
 
 **Recommendation:** APPROVE this factual reconciliation without retroactive merge authorization.
+
+### P6 — Gate B closure and integration recovery (2026-12-05)
+
+P6 Gate B: CLOSED / PASS by the owner on 2026-11-16 (Issue #8). P6 implementation: VALIDATED for tested commit `245b1ccf5d4212d3f34973e526172f20a4928539`, tree `0db696f5e14284849f969310fadf4ee585713045`. The owner separately accepted the actual Mac Docker T19 evidence; the Linux 19 PASS / 1 FAIL remains historical, not a combined 20/20 run. The accepted historical legacy scope FAIL and thirteen missing original P-C files remain documented limitations.
+
+CR-P6-003 integration preparation was previously approved; the B3 candidate `25016e53548b39d4dd294849c00efd425aea0e5f` was reported to fail the G-P04 V3 audit with NameError. Original integration Git objects and failed B3 raw evidence are unavailable in searched sources. This history is retained; no missing original is reconstructed or represented as a new PASS.
+
+CR-P6-004 authorizes bounded integration recovery from preserved main and P6 evidence-only descendant `3cf51e965aa53e0e1a3f368ac663eca413eda8fe`, only under its separate owner-authority receipts and staged gates. New governance and candidate identities require independent verification and fresh integration validation. All previously approved Pilot runtime, contracts, Approval semantics, QA, fixtures, dependencies and historical evidence are protected. Integration validation is pending. No Draft PR, merge into main, or Pilot release is authorized by this entry.
