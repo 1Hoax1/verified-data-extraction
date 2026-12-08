@@ -13,13 +13,47 @@
   "baseline": "0af4a1ff49ccf8fa59c39780d749e15cb5042fc3",
   "correction_start": "66c2b4f97e2b4dbe4e7a01696c89ae5fd0431981",
   "evidence_root": "docs/p6/validation/runtime-20261107-cr-p6-002/",
-  "format": "P6_SCOPE_POLICY_V2_CR_P6_002",
+  "format": "P6_SCOPE_POLICY_V3R_CR_P6_004",
+  "g4r_commit": "c96884c99e13518954a54aaf8986b8799d7db721",
+  "g4r_decisions_blob": "a93274b7653d199e592b68e442cae39092fe1245",
+  "g4r_decisions_sha256": "833dc873d362aaa0b0fb0144effe31a2b5fff0b73c90f1ded088595b1f990fa6",
+  "g4r_decisions_size_bytes": 42028,
+  "g4r_receipt_sha256": "3c6dcc0a4427c916b6607315cc99ee5f8ac1f2158b75f8a7332a0e1821637cf2",
+  "g4r_tree": "fe4844b68c41b5e7242c871a810bf62b633a98f0",
   "implementation_start": "b93e0ef4ed69343968ff7ae4188d586c0d1485a5",
   "owner_record": "docs/p6/decisions/CR-P6-002_OWNER_DECISION_2026-11-07.md",
   "owner_sha256": "ad91837ed5b9b45c6dfe24c9783089e19d7d2c14fc0f67fb766229e9be5d9339",
   "p5_qa_path": "src/vde/p5/qa.py",
   "p5_qa_sha256": "8caee87fce7a0c748e2333b8fe3b1b3333fee3548ee78111516a8eac541d8a52",
   "predecessor_commit": "deddc2799464076227173bd2e4890f552ffe64bf",
+  "published_p6_commit": "3cf51e965aa53e0e1a3f368ac663eca413eda8fe",
+  "published_p6_tree": "8f79ef6e8293f73955a16d2f8ea0767ca33523f5",
+  "recovery_added_paths": [
+    "docs/p6/decisions/CR-P6-004_OWNER_DECISION.md"
+  ],
+  "recovery_cr_sha256": "5318bd07373229d22cab699f59ed2074c00081c18717deb6e33def8ffe91aeed",
+  "recovery_historical_evidence_roots": [
+    "docs/p6/validation/runtime-20261107/",
+    "docs/p6/validation/runtime-20261107-cr-p6-002/"
+  ],
+  "recovery_modified_paths": [
+    "DECISIONS.md",
+    "docs/p6/RELEASE_CHECKLIST.md",
+    "tests/p4/approved_governance_pin_v1.json",
+    "tests/scope_policy.py",
+    "tests/p4/scope_allowlist_v1.json",
+    "tests/p6/scope_audit.py",
+    "tests/p6/scope_policy_v1.json"
+  ],
+  "recovery_owner_record": "docs/p6/decisions/CR-P6-004_OWNER_DECISION.md",
+  "recovery_owner_sha256": "c33d6929bb539b5665edb2b4b3c932236d5db9a08815bc617dc3ef65f48a4465",
+  "recovery_publication_paths": [
+    "docs/p6/validation/integration-recovery-cr-p6-004/G4R_RECEIPT.json",
+    "docs/p6/validation/integration-recovery-cr-p6-004/VALIDATION_REPORT.md",
+    "docs/p6/validation/integration-recovery-cr-p6-004/EVIDENCE_INDEX.json",
+    "docs/p6/validation/integration-recovery-cr-p6-004/INDEPENDENT_REVIEW.md",
+    "docs/p6/validation/integration-recovery-cr-p6-004/MANIFEST.sha256"
+  ],
   "release_paths": [
     "docs/p6/README_PILOT.md",
     "docs/p6/RELEASE_CHECKLIST.md"
@@ -42,5 +76,7 @@
     "tests/p6/scope_audit.py",
     "tests/p6/scope_policy_v1.json",
     "tests/p6/run_validation.py"
-  ]
+  ],
+  "tested_p6_commit": "245b1ccf5d4212d3f34973e526172f20a4928539",
+  "tested_p6_tree": "0db696f5e14284849f969310fadf4ee585713045"
 }

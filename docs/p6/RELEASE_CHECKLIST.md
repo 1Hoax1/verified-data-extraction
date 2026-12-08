@@ -106,3 +106,9 @@ All twenty IDs require actual runtime outcomes on the recorded SHA/tree, raw JUn
 - [ ] Owner separately authorizes Pilot release of the exact package SHA-256 and records unresolved accepted limitations. No approval is inferred from implementation, this checklist, a green subset or a prepared download.
 
 Until those decisions and required runtime checks exist: **P6 Gate B PENDING; merge and Pilot release NOT AUTHORIZED.**
+
+## Governance reconciliation and CR-P6-004 recovery (2026-12-05)
+
+The preceding checklist is retained as historical PENDING / NOT RUN documentation. The owner closed P6 Gate B as CLOSED / PASS on 2026-11-16 (Issue #8) and validated tested P6 commit `245b1ccf5d4212d3f34973e526172f20a4928539`, tree `0db696f5e14284849f969310fadf4ee585713045`. The original Linux T19 FAIL and later separately accepted Mac Docker T19 PASS are distinct observations. Neither historical reports nor manifests are rewritten.
+
+CR-P6-003 B3 failed at G-P04 as reported; original local integration objects and raw failure evidence are unavailable in searched sources. CR-P6-004 defines a bounded recovery from the preserved evidence-only P6 descendant. Recovery candidate integration validation, independent acceptance, evidence publication, Draft PR, merge and Pilot release remain separate gates. See `decisions/CR-P6-004_OWNER_DECISION.md` for the actual approved recovery contract and owner authorizations. No runtime change or new PASS is claimed by this addendum.
