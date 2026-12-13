@@ -208,7 +208,7 @@
   },
   "governance_pin": {
     "path": "tests/p4/approved_governance_pin_v1.json",
-    "sha256": "95b7c92a417ec06a80f3d4e839e136e00100e4313d1bee021c94f5beda1f0df7"
+    "sha256": "13bd49a152e0f016a2a8923012cc9d39cea65dbdc4d7b89ee418d68a5bfc999f"
   },
   "lock_sha256": "7a4ed597bb53a55189cce5b9c5d32b191f150f6cbc92f55122382cd164b42776",
   "p4_source_paths": [
